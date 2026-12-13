@@ -351,7 +351,7 @@ dnv crypto hmac ./payload.json --file --key-env API_HMAC_KEY -q
 > ![warning](/images/icons/warning.svg) Warning: As with `crypto hash`, copy and check modes are restricted to a single input.
 {.warning}
 
-> ![note](/images/icons/warning.svg) Note: SHA-3 may not be available on some OSes such as Windows 10 or macOS.
+> ![note](/images/icons/note.svg) Note: SHA-3 may not be available on some OSes such as Windows 10 or macOS.
 
 ### `dnv color` {#color}
 
