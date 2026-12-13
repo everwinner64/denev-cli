@@ -13,22 +13,22 @@
         "node": ">=22"
     },
     "dependencies": {
-        "posthog-js": "^1.455.1",
+        "posthog-js": "^1.458.9",
         "typewriter-effect": "^2.22.0"
     },
     "devDependencies": {
         "@eslint/js": "^10.0.1",
-        "@rollup/plugin-commonjs": "^29.0.3",
-        "@rollup/plugin-node-resolve": "^16.0.3",
-        "@rollup/plugin-terser": "^1.0.2",
+        "@rollup/plugin-commonjs": "^29.1.1",
+        "@rollup/plugin-node-resolve": "^16.1.0",
+        "@rollup/plugin-terser": "^1.1.0",
         "cssnano": "^9.9.0",
-        "eslint": "^10.15.0",
-        "globals": "^17.14.0",
+        "eslint": "^10.17.0",
+        "globals": "^17.15.0",
         "markdown-it": "^15.0.3",
         "markdown-it-attrs": "^5.0.1",
-        "postcss": "^8.5.33",
-        "rollup": "^4.68.8",
+        "postcss": "^8.5.35",
+        "rollup": "^4.70.2",
         "rollup-plugin-copy": "^3.5.0",
-        "wrangler": "^4.168.0"
+        "wrangler": "^4.173.1"
     }
 }
